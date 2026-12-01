@@ -90,7 +90,7 @@
   },
   "objetivo": "Aumentar seguidores de @jorgenape28 (proxy: visitas al perfil), con enfoque en mujeres (70 % del presupuesto).",
   "aprobacion": "Todo meme hecho por Claude se publica solo con el OK de Jorge. Los que haga Jorge se publican de inmediato.",
-  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios.",
+  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios. 1-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios.",
   "seguidores": {
     "fuente": "Windsor instagram_public · cuenta jorgenape28 · profile_followers_count",
     "meta": {
@@ -156,6 +156,12 @@
         "seguidores": 638,
         "publicaciones": 6,
         "nota": "caché de Windsor (sin cambio vs 24-nov)"
+      },
+      {
+        "fecha": "2026-12-01",
+        "seguidores": 640,
+        "publicaciones": 6,
+        "nota": "caché de Windsor (+2 vs 27-nov)"
       }
     ]
   },
@@ -711,6 +717,17 @@
       "faltan": 9362,
       "dias_restantes": 36,
       "ritmo_necesario_dia": 260
+    },
+    {
+      "fecha": "2026-12-01",
+      "periodo": "2026-11-24 a 2026-11-30",
+      "nota": "Sin gasto (orden global del 30-oct; campaña Seguidores en pausa). Solo seguidores y ritmo.",
+      "seguidores": 640,
+      "ganados_semana": 2,
+      "ganados_desde_17oct": 18,
+      "faltantes": 9360,
+      "dias_restantes": 29,
+      "ritmo_necesario_dia": 323
     }
   ],
   "estrategia": {
@@ -800,6 +817,11 @@
     {
       "fecha": "2026-11-27",
       "seguidores": 638,
+      "fuente": "instagram_public (caché)"
+    },
+    {
+      "fecha": "2026-12-01",
+      "seguidores": 640,
       "fuente": "instagram_public (caché)"
     }
   ]
