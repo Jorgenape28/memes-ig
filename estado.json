@@ -90,7 +90,7 @@
   },
   "objetivo": "Aumentar seguidores de @jorgenape28 (proxy: visitas al perfil), con enfoque en mujeres (70 % del presupuesto).",
   "aprobacion": "Todo meme hecho por Claude se publica solo con el OK de Jorge. Los que haga Jorge se publican de inmediato.",
-  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios. 1-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. 4-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto; campaña Seguidores sigue en pausa; sin cambios.",
+  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios. 1-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. 4-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto; campaña Seguidores sigue en pausa; sin cambios. 8-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. Seguidores 640 (sin cambio vs 1-dic); faltan 9.360 para 10.000 en 22 días (~425/día).",
   "seguidores": {
     "fuente": "Windsor instagram_public · cuenta jorgenape28 · profile_followers_count",
     "meta": {
@@ -834,6 +834,12 @@
       "fecha": "2026-12-04",
       "seguidores": 640,
       "fuente": "instagram_public (caché)"
+    },
+    {
+      "fecha": "2026-12-08",
+      "seguidores": 640,
+      "publicaciones": 6,
+      "nota": "caché de Windsor (sin cambio vs 4-dic)"
     }
   ]
 }
