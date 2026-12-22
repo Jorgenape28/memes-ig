@@ -90,7 +90,7 @@
   },
   "objetivo": "Aumentar seguidores de @jorgenape28 (proxy: visitas al perfil), con enfoque en mujeres (70 % del presupuesto).",
   "aprobacion": "Todo meme hecho por Claude se publica solo con el OK de Jorge. Los que haga Jorge se publican de inmediato.",
-  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios. 1-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. 4-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto; campaña Seguidores sigue en pausa; sin cambios. 8-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. Seguidores 640 (sin cambio vs 1-dic); faltan 9.360 para 10.000 en 22 días (~425/día). 11-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); campaña Seguidores sigue en pausa; sin cambios. Seguidores 639 (−1 vs 8-dic); faltan 9.361 para 10.000 en 19 días (~493/día). 15-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. Seguidores 638 (−1 vs 11-dic); faltan 9.362 para 10.000 en 15 días (~624/día). 18-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); campaña Seguidores sigue en pausa; sin cambios. Seguidores 637 (−1 vs 15-dic); faltan 9.363 para 10.000 en 12 días (~781/día).",
+  "estado_campana": "Campaña Memes PAUSADA (14-nov, retirada). Campaña Seguidores 120253446247610220 PAUSADA desde su creación (16-nov); anuncios listos en pausa solo para Dfqs7H-BJgE (Mixto 120253569763650220 —reemplazo del 24-nov—, Todos 120253446273510220). Reels bloqueados por música: De3PqsqBXfA, DftHoA3Byzb, Df02zhJhlJE. Df5ydbYhv-w ya no está en el perfil (24-nov). 27-nov: sin reels nuevos; sin cambios. 1-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. 4-dic: sin reels nuevos (último del perfil: DftHoA3Byzb, 13-nov); sin gasto; campaña Seguidores sigue en pausa; sin cambios. 8-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. Seguidores 640 (sin cambio vs 1-dic); faltan 9.360 para 10.000 en 22 días (~425/día). 11-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); campaña Seguidores sigue en pausa; sin cambios. Seguidores 639 (−1 vs 8-dic); faltan 9.361 para 10.000 en 19 días (~493/día). 15-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); sin gasto en la semana; campaña Seguidores sigue en pausa; sin cambios. Seguidores 638 (−1 vs 11-dic); faltan 9.362 para 10.000 en 15 días (~624/día). 18-dic: sin reels nuevos (perfil con 6 publicaciones; último: DftHoA3Byzb, 13-nov); campaña Seguidores sigue en pausa; sin cambios. Seguidores 637 (−1 vs 15-dic); faltan 9.363 para 10.000 en 12 días (~781/día). 22-dic: Windsor respondió «No instagram_public accounts are configured» (la cuenta jorgenape28 ya no está seleccionada en el conector instagram_public de Windsor): no se pudieron leer reels ni seguidores; sin cambios en anuncios; campaña Seguidores sigue en pausa. Último dato de seguidores: 637 (18-dic); faltan 9.363 para 10.000 en 8 días (~1.170/día).",
   "seguidores": {
     "fuente": "Windsor instagram_public · cuenta jorgenape28 · profile_followers_count",
     "meta": {
@@ -243,7 +243,12 @@
   },
   "formato": "SOLO REELS (Jorge, 16-oct 22:04): nada de imagen fija, ni en anuncios ni en el perfil.",
   "windsor": {
-    "nota": "El 16-oct a las 21:49 se desactivó por error 'Enable write actions' (ajuste global de Windsor, no por conector) y se volvió a activar en Settings > API Access. No tocar ese interruptor."
+    "nota": "El 16-oct a las 21:49 se desactivó por error 'Enable write actions' (ajuste global de Windsor, no por conector) y se volvió a activar en Settings > API Access. No tocar ese interruptor.",
+    "instagram_public": {
+      "estado": "SIN CUENTA desde la corrida del 22-dic",
+      "error": "No instagram_public accounts are configured",
+      "accion_de_jorge": "volver a seleccionar jorgenape28 en https://onboard.windsor.ai?datasource=instagram_public"
+    }
   },
   "material_usado": [
     {
@@ -757,6 +762,15 @@
       "faltantes": 9362,
       "dias_restantes": 15,
       "ritmo_necesario_dia": 624
+    },
+    {
+      "fecha": "2026-12-22",
+      "periodo": "2026-12-15 a 2026-12-21",
+      "nota": "Sin gasto (orden global del 30-oct; campaña Seguidores en pausa). Seguidores no legibles: Windsor sin cuenta instagram_public. Último dato 637 (18-dic).",
+      "seguidores_ultimo_dato": 637,
+      "faltantes": 9363,
+      "dias_restantes": 8,
+      "ritmo_necesario_dia": 1170
     }
   ],
   "estrategia": {
@@ -879,6 +893,11 @@
       "fecha": "2026-12-18",
       "seguidores": 637,
       "fuente": "instagram_public (caché)"
+    },
+    {
+      "fecha": "2026-12-22",
+      "seguidores": null,
+      "fuente": "instagram_public sin cuenta configurada en Windsor; último dato 637 (18-dic)"
     }
   ]
 }
